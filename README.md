@@ -9,7 +9,7 @@ The Python generators import `src/database.py` for the MySQL connection. This
 file is intentionally ignored by Git because it contains local database
 credentials and must be created separately on each machine.
 
-1. Create `src/database.py` locally.
+1. Create `database.py` locally.
 2. Configure the connection for the `product_telemetry` MySQL database.
 3. Keep the password outside source control, preferably in an environment
 	variable or another local secret store.
