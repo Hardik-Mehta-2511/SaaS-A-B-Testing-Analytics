@@ -1,0 +1,23 @@
+
+
+# Secrets
+.env
+*.env
+
+# Tableau extracts
+*.hyper
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
